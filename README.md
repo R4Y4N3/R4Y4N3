@@ -23,9 +23,8 @@ Small projects I build to explore AI security in practice:
 ## Selected findings
 
 - [Coding-agent workspace security](findings/coding-agent-workspace-trust.md) — untrusted content could cross into persistent executable workspace configuration.
-- [Agentic payment authorization](https://r4y4n3.tech/blog/from-prompts-to-payments/) — a payment can satisfy protocol checks without matching the user's spending permissions. This is a design analysis, not a vulnerability disclosure.
 
-## Writing
+## Research & Writing
 
 I write about [agentic security](https://r4y4n3.tech/blog/): how prompt injection can influence tool use, how to enforce an agent’s permissions, and what changes when agents can spend money or act in the physical world.
 
