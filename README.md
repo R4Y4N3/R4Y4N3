@@ -6,7 +6,7 @@ I’m an AI security researcher and red teamer based in Algeria. I study the sec
 
 I look at what happens when AI systems can access sensitive data, call tools, or act on someone’s behalf. My work includes prompt injection, MCP and tool permissions, and the checks that determine whether an agent is allowed to take an action.
 
-I develop tools and experiments for AI security research and take part in **AI bug bounty programs and red-teaming challenges**. I look beyond the model’s response: what did the system actually allow, under what conditions, and which safeguard should have stopped it?
+I build tools and design tests to evaluate how AI systems behave under adversarial conditions. I conduct independent vulnerability research, participate in **AI bug bounty programs and red-teaming challenges**, and have conducted **AI red-team engagements** for multiple clients. When I investigate a finding, I look beyond the model’s response: what did the system actually allow, under what conditions, and which safeguard should have stopped it?
 
 [Explore my research projects](https://r4y4n3.tech/work/)
 
