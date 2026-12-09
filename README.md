@@ -1,6 +1,8 @@
-# Rayane Boucheraine (R4Y4N3)
+<h1 align="center">R4Y4N3</h1>
 
-I’m an AI security researcher and red teamer based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
+<p align="center"><strong>Rayane Boucheraine</strong> · AI security researcher and red teamer</p>
+
+Based in Algeria, I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
 
 ## Research
 
