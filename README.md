@@ -39,7 +39,7 @@ I write about [agentic security](https://r4y4n3.tech/blog/): how prompt injectio
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,rust,go,c,js" alt="Python, Rust, Go, C and JavaScript" />
 </p>
-<p align="center"><strong>Python · Rust · Go · C · JavaScript</strong> on Linux</p>
+<p align="center"><strong>Python · Rust · Go · C · JavaScript</strong></p>
 
 ## Contact
 
