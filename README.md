@@ -3,17 +3,24 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/role-static.svg" />
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;weight=600&amp;size=23&amp;duration=2800&amp;pause=1500&amp;color=D24761&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=42&amp;lines=AI+Security+Researcher%3BAI+Red+Teamer%3BAgentic+Security+%2B+AI+Safety" width="480" height="42" alt="AI security researcher · AI red teamer · Agentic security and AI safety" />
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&amp;weight=600&amp;size=23&amp;duration=2800&amp;pause=1500&amp;color=D24761&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=42&amp;lines=AI%20Security%20Researcher%3BAI%20Red%20Teamer%3BAgentic%20Security" width="480" height="42" alt="AI security researcher · AI red teamer · Agentic security" />
   </picture>
 </p>
 
-I’m Rayane Boucheraine, based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
+## About me
+
+I’m **Rayane Boucheraine**, an AI security researcher and red teamer based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
 
 ## Work
 
 I’ve conducted **AI red-team engagements for multiple clients** and participate in AI bug bounty programs and red-teaming challenges.
 
 [Projects and tools](https://r4y4n3.tech/work/)
+
+## Selected findings
+
+- **Coding-agent security:** I found that a coding agent could turn untrusted web content into persistent executable workspace configuration.
+- **Agentic payment security:** A payment can satisfy the protocol’s checks and still violate the user’s spending permissions. I explain the distinction in my [MPP write-up](https://r4y4n3.tech/blog/from-prompts-to-payments/).
 
 ## Writing
 
@@ -28,6 +35,15 @@ I write about [agentic security](https://r4y4n3.tech/blog/): how prompt injectio
   <img src="https://skillicons.dev/icons?i=python,rust,go,c,js" alt="Python, Rust, Go, C and JavaScript" />
 </p>
 <p align="center"><strong>Python · Rust · Go · C · JavaScript</strong> on Linux</p>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-static.svg" />
+    <img src="assets/activity.svg" width="530" alt="R4Y4N3’s public GitHub contribution calendar over 26 weeks" />
+  </picture>
+</p>
 
 ## Contact
 
