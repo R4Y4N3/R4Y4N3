@@ -1,10 +1,10 @@
-<h1 align="center">
+<h3 align="center">
   R4Y4N3<br /><br />
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-role-static.svg" />
     <img src="assets/intro-role-animated.svg" width="480" alt="AI security researcher" />
   </picture>
-</h1>
+</h3>
 
 ## About me
 
