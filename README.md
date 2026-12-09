@@ -2,7 +2,7 @@
   R4Y4N3<br />
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/role-static.svg" />
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&amp;weight=600&amp;size=23&amp;duration=2800&amp;pause=1500&amp;color=D24761&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=42&amp;lines=AI%20Security%20Researcher%3BAI%20Red%20Teamer%3BAgentic%20Security" width="480" height="42" alt="AI security researcher · AI red teamer · Agentic security" />
+    <img src="assets/role-typing.svg" width="480" height="42" alt="AI security researcher" />
   </picture>
 </h1>
 
