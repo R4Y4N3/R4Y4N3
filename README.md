@@ -1,63 +1,26 @@
-<h1 align="center">Hey 👋, I'm Rayane Boucheraine</h1>
+# Rayane Boucheraine (R4Y4N3)
 
-<h3 align="center">AI Security Researcher</h3>
+I’m an AI security researcher and red teamer based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
 
-<br>
+## Research
 
-## About Me
+I look at what happens when AI systems can access sensitive data, call tools, or act on someone’s behalf. My work includes prompt injection, MCP and tool permissions, and the checks that determine whether an agent is allowed to take an action.
 
-Focused on the security of **LLMs and agentic systems** through adversarial testing and vulnerability research.
+I develop tools and experiments for AI security research and take part in **AI bug bounty programs and red-teaming challenges**. I look beyond the model’s response: what did the system actually allow, under what conditions, and which safeguard should have stopped it?
 
-I work on **prompt injection, agent/tool interactions, RAG security, MCP security, authorization boundaries, and emerging attack surfaces in AI-powered applications**.
+[Explore my research projects](https://r4y4n3.tech/work/)
 
-Previously focused on **blockchain security**, where I developed a strong adversarial mindset through audits, vulnerability research, and protocol analysis.
+## Writing
 
-<br>
+I write about [agentic security](https://r4y4n3.tech/blog/), especially tool use and delegated authority.
 
-## Stack
+- [When Agents Become the Users](https://r4y4n3.tech/blog/when-agents-become-the-users/)
+- [From Prompts to Payments: Inside MPP and the Security of Agentic Payments](https://r4y4n3.tech/blog/from-prompts-to-payments/)
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,rust,go,c,js"
-    alt="Python, Rust, Go, C and JavaScript"
-  />
-</p>
+## Tools
 
-<p align="center">
-  <strong>Python · Rust · Go · C · JavaScript</strong>
-</p>
+I primarily work with **Python, Rust, Go, C, and JavaScript** on Linux.
 
-<br>
+## Contact
 
-## Security Research
-
-**AI & Agent Security**  
-Red-team LLM and agentic systems across indirect prompt injection, RAG, MCP/tool trust boundaries, authorization failures, and agent-driven attack chains — with an emphasis on real-world exploitability and impact.
-
-**Vulnerability Research**  
-Discover and validate vulnerabilities in AI-powered applications, trace them to their root cause, and build reproducible attack chains and PoCs covering access control, persistence, tool abuse, and data exposure.
-
-<br>
-
-## Connect With Me
-
-<br>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rayane-boucheraine"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://x.com/R4Y4N3___"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>&nbsp;
-  <a href="mailto:r_boucheraine@estin.dz"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<br>
-
-<p align="center">────────────</p>
-
-<br>
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"
-    alt="GitHub contribution snake"
-  />
-</p>
+[Portfolio](https://r4y4n3.tech/) · [LinkedIn](https://www.linkedin.com/in/rayane-boucheraine/) · [X](https://x.com/R4Y4N3___) · [Gray Swan Arena](https://app.grayswan.ai/arena/user/6a79cd9c03c1ef4f82bf2cc4) · [Email](mailto:r_boucheraine@estin.dz)
