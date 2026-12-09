@@ -38,15 +38,6 @@ I write about [agentic security](https://r4y4n3.tech/blog/): how prompt injectio
 </p>
 <p align="center"><strong>Python · Rust · Go · C · JavaScript</strong> on Linux</p>
 
-## GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity-static.svg" />
-    <img src="assets/activity.svg" width="530" alt="R4Y4N3’s public GitHub contribution calendar over 26 weeks" />
-  </picture>
-</p>
-
 ## Contact
 
 <p align="center">
