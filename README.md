@@ -1,26 +1,29 @@
-<h1 align="center">R4Y4N3</h1>
-
-<p align="center">
+<h1 align="center">
+  R4Y4N3<br />
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/role-static.svg" />
     <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&amp;weight=600&amp;size=23&amp;duration=2800&amp;pause=1500&amp;color=D24761&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=42&amp;lines=AI%20Security%20Researcher%3BAI%20Red%20Teamer%3BAgentic%20Security" width="480" height="42" alt="AI security researcher · AI red teamer · Agentic security" />
   </picture>
-</p>
+</h1>
 
 ## About me
 
-I’m **Rayane Boucheraine**, an AI security researcher and red teamer based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
-
-## Work
+I’m **Rayane Boucheraine**, an AI security researcher and red teamer based in Algeria. I work to make the AI world safer by studying **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
 
 I’ve conducted **AI red-team engagements for multiple clients** and participate in AI bug bounty programs and red-teaming challenges.
 
-[Projects and tools](https://r4y4n3.tech/work/)
+## Work
+
+Small projects I build to explore AI security in practice:
+
+- [AI Agent Security Lab](https://r4y4n3.tech/work/ai-agent-security-lab/) — a local testbed for agent permissions and tool use.
+- [MCP Least Privilege Lab](https://r4y4n3.tech/work/mcp-least-privilege-lab/) — experiments with tightly scoped permissions for MCP tools.
+- [Coding Agent Security Toolkit](https://r4y4n3.tech/work/coding-agent-security/) — a toolkit for evaluating coding-agent execution boundaries.
 
 ## Selected findings
 
-- **Coding-agent security:** I found that a coding agent could turn untrusted web content into persistent executable workspace configuration.
-- **Agentic payment security:** A payment can satisfy the protocol’s checks and still violate the user’s spending permissions. I explain the distinction in my [MPP write-up](https://r4y4n3.tech/blog/from-prompts-to-payments/).
+- [Coding-agent workspace security](findings/coding-agent-workspace-trust.md) — untrusted content could cross into persistent executable workspace configuration.
+- [Agentic payment authorization](https://r4y4n3.tech/blog/from-prompts-to-payments/) — a payment can satisfy protocol checks without matching the user's spending permissions. This is a design analysis, not a vulnerability disclosure.
 
 ## Writing
 
