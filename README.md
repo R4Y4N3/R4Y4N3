@@ -25,7 +25,7 @@ Small projects I build to explore AI security in practice:
 
 ## Selected findings
 
-- [Coding-agent workspace security](findings/coding-agent-workspace-trust.md) — untrusted content could cross into persistent executable workspace configuration.
+- [How indirect prompt injection in a coding agent can lead to RCE](https://r4y4n3.tech/blog/kiro-prompt-injection-startup-hook/) — a troubleshooting page got a coding agent to save a shell command for its next chat session.
 
 ## Research & Writing
 
