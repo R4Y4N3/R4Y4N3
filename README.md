@@ -9,13 +9,18 @@
 
 I’m Rayane Boucheraine, based in Algeria. I study the security of **AI models, LLM-powered applications, autonomous agents, and Physical AI**.
 
-## Research
+## Work
 
-My focus is **agentic security**, particularly prompt injection, MCP and tool permissions, and authorization. I’ve conducted **AI red-team engagements for multiple clients** and participate in AI bug bounty programs and red-teaming challenges.
+I’ve conducted **AI red-team engagements for multiple clients** and participate in AI bug bounty programs and red-teaming challenges.
 
-## Work &amp; writing
+[Projects and tools](https://r4y4n3.tech/work/)
 
-[Projects and tools](https://r4y4n3.tech/work/) · [Technical blog](https://r4y4n3.tech/blog/)
+## Writing
+
+I write about [agentic security](https://r4y4n3.tech/blog/): how prompt injection can influence tool use, how to enforce an agent’s permissions, and what changes when agents can spend money or act in the physical world.
+
+- [When Agents Become the Users](https://r4y4n3.tech/blog/when-agents-become-the-users/)
+- [From Prompts to Payments: Inside MPP and the Security of Agentic Payments](https://r4y4n3.tech/blog/from-prompts-to-payments/)
 
 ## Stack
 
