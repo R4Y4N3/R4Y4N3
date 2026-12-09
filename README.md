@@ -1,5 +1,8 @@
 <h3 align="center">
-  R4Y4N3<br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-title-dark.svg" />
+    <img src="assets/profile-title-light.svg" width="180" height="40" alt="R4Y4N3" />
+  </picture><br /><br />
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-role-static.svg" />
     <img src="assets/intro-role-animated.svg" width="480" alt="AI security researcher" />
