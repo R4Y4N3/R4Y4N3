@@ -1,8 +1,7 @@
 <h1 align="center">
-  R4Y4N3<br />
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/role-static.svg" />
-    <img src="assets/role-typing.svg" width="480" height="42" alt="AI security researcher" />
+    <img src="assets/role-typing.svg" width="540" alt="R4Y4N3 — AI security researcher" />
   </picture>
 </h1>
 
